@@ -18,8 +18,11 @@ Average Annual Income:$0-$30,000
 **Psychographics**
 
 Procrastinators
+
 People with busy schedules
-People in need of time management 
+
+People in need of time management
+ 
 People who want to be organized with daily activities 
 
 #Experience
@@ -36,3 +39,15 @@ I will have two main screens the category screen and another for user input with
 ###Data Models###
 
 #MVP Milestones
+
+1.Easy Sketch of what screens will look like on the screen
+
+2.Find resources and code that already exists to save me time
+
+3.Use sketch or InDesign to see the screens in better detail and color
+
+4.Focus on getting all the coding done
+
+5.Try my app in multiple devices
+6.Let users test my app and give me feedback
+7.Iterate,Iterate,Iterate
