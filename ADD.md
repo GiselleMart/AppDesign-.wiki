@@ -1,1 +1,38 @@
-Welcome to the AppDesign- wiki!
+# Objective
+RemindMeAgain is an app that reminds you to do certain tasks you want to do but never really remember or forget to do. It has several categories such as education, hobbies, and family/friends so that the user can input tasks. It sends reminders to the user every so often.
+
+#Audience
+
+Target Market:Teenagers and young adults from ages 14-30 
+but it also can be used by people of middle age and elders who are in need of time management
+
+
+**Demographics**
+
+Location: United States 
+
+Geographic within country:Urban 
+
+Average Annual Income:$0-$30,000
+
+**Psychographics**
+
+Procrastinators
+People with busy schedules
+People in need of time management 
+People who want to be organized with daily activities 
+
+#Experience
+The outcome for the user is feeling a sense of accomplishment every time they use RemindMeAgain and they are able to complete all their tasks. The user should be able to easily use the app without having to worry about a lot of buttons the front hand of the app will be very user friendly and easy to use. 
+
+Personally I always have a series of tasks I want to do such as go to the library and check out a book or go on a run but I get distracted doing other non productive tasks.
+
+#Technical#
+###External Services###
+I will be using Apple's or other reminder frameworks reminder API and tweeking it for my purposes
+###Screens###
+I will have two main screens the category screen and another for user input with a save button and delete.
+###View/View Controllers/Classes###
+###Data Models###
+
+#MVP Milestones
