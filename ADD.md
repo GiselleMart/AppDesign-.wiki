@@ -38,7 +38,9 @@ I will have one main screen with the reminder and quote and another one for a us
 ###View/View Controllers/Classes###
 ###Data Models###
 created at(time)
+
 updated at
+
 object id
 
 
