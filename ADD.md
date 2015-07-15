@@ -34,9 +34,13 @@ Personally I always have a series of tasks I want to do such as go to the librar
 ###External Services###
 I will be using Apple's or other reminder frameworks reminder API and tweeking it for my purposes
 ###Screens###
-I will have two main screens the category screen and another for user input with a save button and delete.
+I will have one main screen with the reminder and quote and another one for a user input one for each task.
 ###View/View Controllers/Classes###
 ###Data Models###
+created at(time)
+updated at
+object id
+
 
 #MVP Milestones
 
