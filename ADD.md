@@ -34,25 +34,22 @@ Personally I always have a series of tasks I want to do such as go to the librar
 ###External Services###
 I will be using Apple's or other reminder frameworks reminder API and tweeking it for my purposes
 ###Screens###
-I will have one main screen with the reminder and quote and another one for a user input one for each task.
+Main screen: This screen will show the user their task as well as a quote 
+The Second Screen: this will have a field where the user can write the category at the top and write down their task
+
 ###View/View Controllers/Classes###
 ###Data Models###
-created at(time)
-
-updated at
-
-object id
-
+using realm instead of parse
 
 #MVP Milestones
-week 3:
+##week 3:
 screen that shows user task 
 
 screen that allows the user to input task
 
 working trash and adding buttons
 
-week 4: 
+##week 4: 
 market research of competitors (check)
 
 hand sketch of screens(check)
@@ -61,15 +58,32 @@ Sketch design of screens(in progress)
 
 integrate a quote api properly into my work so that the user can see a new quote and be reminded of their task (In Progress)
 
-week 5:
+##week 5:
 beautify the user interface
 
 set picture background on app
 
-week 6:
+##week 6:
 observe others use my app
 
 iterate from their feedback as well as my observations
+
+make sure to credit anyones work 
+
+ship my app 
+
+##week 7
+
+continue updating my app 
+
+fix any issues I encounter 
+
+it will probably take some time for my app to be reviewed
+
+## week 8 
+I hope that bu this week I will be done with my app
+
+I can focus on any last minute changes 
 
 
 
