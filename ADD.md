@@ -45,15 +45,33 @@ object id
 
 
 #MVP Milestones
+week 3:
+screen that shows user task 
 
-1.Easy Sketch of what screens will look like on the screen
+screen that allows the user to input task
 
-2.Find resources and code that already exists to save me time
+working trash and adding buttons
 
-3.Use sketch or InDesign to see the screens in better detail and color
+week 4: 
+market research of competitors (check)
 
-4.Focus on getting all the coding done
+hand sketch of screens(check)
 
-5.Try my app in multiple devices
-6.Let users test my app and give me feedback
-7.Iterate,Iterate,Iterate
+Sketch design of screens(in progress)
+
+integrate a quote api properly into my work so that the user can see a new quote and be reminded of their task (In Progress)
+
+week 5:
+beautify the user interface
+
+set picture background on app
+
+week 6:
+observe others use my app
+
+iterate from their feedback as well as my observations
+
+
+
+
+
